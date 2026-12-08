@@ -1,0 +1,7 @@
+streamlit
+PyMuPDF
+Pillow
+edge-tts
+moviepy>=2.0
+imageio-ffmpeg
+google-genai
